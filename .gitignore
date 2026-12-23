@@ -1,0 +1,80 @@
+# OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+Desktop.ini
+*~
+.directory
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+google-services.json
+*.jks
+*.keystore
+!debug.keystore
+
+# Blood
+.blood/
+**/.blood-cache/
+**/target/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.ll
+*.bc
+*.s
+
+# WASM outputs
+*.wasm
+*.wat
+*.wasm.map
+apps/**/dist/
+apps/**/out/
+host-android/**/assets/wasm/
+host-android/**/assets/ui/
+
+# Node (ui.web host tooling, falls genutzt)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Python / misc tooling
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+.cache/
+tmp/
+temp/
